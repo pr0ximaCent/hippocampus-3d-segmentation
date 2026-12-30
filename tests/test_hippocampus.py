@@ -3,7 +3,7 @@ import pytest
 import torch
 
 from hippocampus import evaluate
-from hippocampus.data import SHAPE, fake_cases, pad, split_cases
+from hippocampus.data import SHAPE, fake_cases, pad, person, split_cases
 from hippocampus.metrics import dice, hd95, volume_mm3
 from hippocampus.model import UNet3D, dice_ce_loss
 from hippocampus.train import augment, fit, mean_dice, predict
@@ -29,11 +29,14 @@ def test_boundary_distance_and_volume():
     assert volume_mm3(a, 2.0) == 432
 
 
-def test_split_has_no_overlap_and_is_repeatable():
-    cases = [f"hippocampus_{i:03d}.nii.gz" for i in range(260)]
+def test_split_keeps_both_sides_of_a_brain_together_and_is_repeatable():
+    cases = [f"hippocampus_{i:03d}.nii.gz" for i in range(1, 261)]
     split = split_cases(cases)
-    assert [len(split[k]) for k in ("train", "val", "test")] == [182, 39, 39]
+    assert [len(split[k]) for k in ("train", "val", "test")] == [180, 40, 40]
     assert sorted(sum(split.values(), [])) == cases
+    assert person(cases[0]) == person(cases[1]) != person(cases[2])
+    people = [{person(c) for c in names} for names in split.values()]
+    assert not (people[0] & people[1] or people[0] & people[2] or people[1] & people[2])
     assert split == split_cases(cases[::-1])
 
 

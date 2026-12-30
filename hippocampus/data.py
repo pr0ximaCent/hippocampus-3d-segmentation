@@ -37,11 +37,20 @@ def list_cases(folder):
     return sorted(p.name for p in (Path(folder) / "labelsTr").glob("hippocampus_*.nii.gz"))
 
 
+def person(name):
+    """The scans come in pairs: 001 and 002 are the two sides of one brain, 003 and 004 of the next, and so on.
+
+    The dataset does not say this. It was found by comparing brightness: these pairs are almost identical in it.
+    """
+    return (int(name.split("_")[1][:3]) + 1) // 2
+
+
 def split_cases(cases, seed=0):
-    """70% training, 15% validation, 15% test. The same seed gives the same split."""
-    cases = np.random.default_rng(seed).permutation(sorted(cases)).tolist()
-    n_val = n_test = max(1, round(0.15 * len(cases)))
-    return {"train": cases[n_val + n_test :], "val": cases[:n_val], "test": cases[n_val : n_val + n_test]}
+    """70% training, 15% validation, 15% test, counted in people. Both sides of a brain always stay together."""
+    people = np.random.default_rng(seed).permutation(sorted({person(c) for c in cases})).tolist()
+    n = max(1, round(0.15 * len(people)))
+    groups = {"train": people[2 * n :], "val": people[:n], "test": people[n : 2 * n]}
+    return {k: [c for c in sorted(cases) if person(c) in set(g)] for k, g in groups.items()}
 
 
 def load_case(folder, name):
