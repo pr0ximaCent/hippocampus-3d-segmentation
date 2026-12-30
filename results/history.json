@@ -1,0 +1,572 @@
+{
+  "split": {
+    "train": [
+      "hippocampus_006.nii.gz",
+      "hippocampus_007.nii.gz",
+      "hippocampus_008.nii.gz",
+      "hippocampus_011.nii.gz",
+      "hippocampus_015.nii.gz",
+      "hippocampus_017.nii.gz",
+      "hippocampus_019.nii.gz",
+      "hippocampus_020.nii.gz",
+      "hippocampus_023.nii.gz",
+      "hippocampus_024.nii.gz",
+      "hippocampus_033.nii.gz",
+      "hippocampus_034.nii.gz",
+      "hippocampus_035.nii.gz",
+      "hippocampus_036.nii.gz",
+      "hippocampus_039.nii.gz",
+      "hippocampus_040.nii.gz",
+      "hippocampus_041.nii.gz",
+      "hippocampus_042.nii.gz",
+      "hippocampus_045.nii.gz",
+      "hippocampus_046.nii.gz",
+      "hippocampus_048.nii.gz",
+      "hippocampus_049.nii.gz",
+      "hippocampus_050.nii.gz",
+      "hippocampus_051.nii.gz",
+      "hippocampus_052.nii.gz",
+      "hippocampus_053.nii.gz",
+      "hippocampus_056.nii.gz",
+      "hippocampus_057.nii.gz",
+      "hippocampus_058.nii.gz",
+      "hippocampus_060.nii.gz",
+      "hippocampus_064.nii.gz",
+      "hippocampus_065.nii.gz",
+      "hippocampus_067.nii.gz",
+      "hippocampus_068.nii.gz",
+      "hippocampus_070.nii.gz",
+      "hippocampus_074.nii.gz",
+      "hippocampus_075.nii.gz",
+      "hippocampus_077.nii.gz",
+      "hippocampus_083.nii.gz",
+      "hippocampus_084.nii.gz",
+      "hippocampus_087.nii.gz",
+      "hippocampus_088.nii.gz",
+      "hippocampus_089.nii.gz",
+      "hippocampus_090.nii.gz",
+      "hippocampus_091.nii.gz",
+      "hippocampus_092.nii.gz",
+      "hippocampus_095.nii.gz",
+      "hippocampus_096.nii.gz",
+      "hippocampus_097.nii.gz",
+      "hippocampus_098.nii.gz",
+      "hippocampus_099.nii.gz",
+      "hippocampus_101.nii.gz",
+      "hippocampus_102.nii.gz",
+      "hippocampus_107.nii.gz",
+      "hippocampus_108.nii.gz",
+      "hippocampus_114.nii.gz",
+      "hippocampus_123.nii.gz",
+      "hippocampus_124.nii.gz",
+      "hippocampus_125.nii.gz",
+      "hippocampus_126.nii.gz",
+      "hippocampus_127.nii.gz",
+      "hippocampus_130.nii.gz",
+      "hippocampus_132.nii.gz",
+      "hippocampus_133.nii.gz",
+      "hippocampus_135.nii.gz",
+      "hippocampus_136.nii.gz",
+      "hippocampus_143.nii.gz",
+      "hippocampus_144.nii.gz",
+      "hippocampus_145.nii.gz",
+      "hippocampus_146.nii.gz",
+      "hippocampus_148.nii.gz",
+      "hippocampus_149.nii.gz",
+      "hippocampus_150.nii.gz",
+      "hippocampus_152.nii.gz",
+      "hippocampus_154.nii.gz",
+      "hippocampus_155.nii.gz",
+      "hippocampus_156.nii.gz",
+      "hippocampus_157.nii.gz",
+      "hippocampus_158.nii.gz",
+      "hippocampus_160.nii.gz",
+      "hippocampus_163.nii.gz",
+      "hippocampus_164.nii.gz",
+      "hippocampus_165.nii.gz",
+      "hippocampus_166.nii.gz",
+      "hippocampus_169.nii.gz",
+      "hippocampus_170.nii.gz",
+      "hippocampus_173.nii.gz",
+      "hippocampus_174.nii.gz",
+      "hippocampus_180.nii.gz",
+      "hippocampus_181.nii.gz",
+      "hippocampus_184.nii.gz",
+      "hippocampus_188.nii.gz",
+      "hippocampus_189.nii.gz",
+      "hippocampus_190.nii.gz",
+      "hippocampus_193.nii.gz",
+      "hippocampus_194.nii.gz",
+      "hippocampus_195.nii.gz",
+      "hippocampus_199.nii.gz",
+      "hippocampus_203.nii.gz",
+      "hippocampus_204.nii.gz",
+      "hippocampus_205.nii.gz",
+      "hippocampus_210.nii.gz",
+      "hippocampus_212.nii.gz",
+      "hippocampus_219.nii.gz",
+      "hippocampus_220.nii.gz",
+      "hippocampus_231.nii.gz",
+      "hippocampus_232.nii.gz",
+      "hippocampus_233.nii.gz",
+      "hippocampus_234.nii.gz",
+      "hippocampus_238.nii.gz",
+      "hippocampus_242.nii.gz",
+      "hippocampus_245.nii.gz",
+      "hippocampus_248.nii.gz",
+      "hippocampus_251.nii.gz",
+      "hippocampus_252.nii.gz",
+      "hippocampus_253.nii.gz",
+      "hippocampus_257.nii.gz",
+      "hippocampus_259.nii.gz",
+      "hippocampus_260.nii.gz",
+      "hippocampus_263.nii.gz",
+      "hippocampus_264.nii.gz",
+      "hippocampus_265.nii.gz",
+      "hippocampus_269.nii.gz",
+      "hippocampus_274.nii.gz",
+      "hippocampus_276.nii.gz",
+      "hippocampus_277.nii.gz",
+      "hippocampus_282.nii.gz",
+      "hippocampus_286.nii.gz",
+      "hippocampus_287.nii.gz",
+      "hippocampus_288.nii.gz",
+      "hippocampus_289.nii.gz",
+      "hippocampus_290.nii.gz",
+      "hippocampus_292.nii.gz",
+      "hippocampus_297.nii.gz",
+      "hippocampus_298.nii.gz",
+      "hippocampus_299.nii.gz",
+      "hippocampus_300.nii.gz",
+      "hippocampus_303.nii.gz",
+      "hippocampus_304.nii.gz",
+      "hippocampus_305.nii.gz",
+      "hippocampus_311.nii.gz",
+      "hippocampus_316.nii.gz",
+      "hippocampus_317.nii.gz",
+      "hippocampus_318.nii.gz",
+      "hippocampus_319.nii.gz",
+      "hippocampus_320.nii.gz",
+      "hippocampus_321.nii.gz",
+      "hippocampus_322.nii.gz",
+      "hippocampus_325.nii.gz",
+      "hippocampus_326.nii.gz",
+      "hippocampus_329.nii.gz",
+      "hippocampus_330.nii.gz",
+      "hippocampus_340.nii.gz",
+      "hippocampus_343.nii.gz",
+      "hippocampus_345.nii.gz",
+      "hippocampus_349.nii.gz",
+      "hippocampus_350.nii.gz",
+      "hippocampus_353.nii.gz",
+      "hippocampus_354.nii.gz",
+      "hippocampus_355.nii.gz",
+      "hippocampus_356.nii.gz",
+      "hippocampus_359.nii.gz",
+      "hippocampus_360.nii.gz",
+      "hippocampus_363.nii.gz",
+      "hippocampus_367.nii.gz",
+      "hippocampus_368.nii.gz",
+      "hippocampus_370.nii.gz",
+      "hippocampus_375.nii.gz",
+      "hippocampus_376.nii.gz",
+      "hippocampus_378.nii.gz",
+      "hippocampus_380.nii.gz",
+      "hippocampus_381.nii.gz",
+      "hippocampus_383.nii.gz",
+      "hippocampus_385.nii.gz",
+      "hippocampus_386.nii.gz",
+      "hippocampus_393.nii.gz",
+      "hippocampus_394.nii.gz"
+    ],
+    "val": [
+      "hippocampus_014.nii.gz",
+      "hippocampus_025.nii.gz",
+      "hippocampus_026.nii.gz",
+      "hippocampus_093.nii.gz",
+      "hippocampus_094.nii.gz",
+      "hippocampus_104.nii.gz",
+      "hippocampus_141.nii.gz",
+      "hippocampus_142.nii.gz",
+      "hippocampus_161.nii.gz",
+      "hippocampus_162.nii.gz",
+      "hippocampus_171.nii.gz",
+      "hippocampus_172.nii.gz",
+      "hippocampus_177.nii.gz",
+      "hippocampus_178.nii.gz",
+      "hippocampus_185.nii.gz",
+      "hippocampus_197.nii.gz",
+      "hippocampus_217.nii.gz",
+      "hippocampus_221.nii.gz",
+      "hippocampus_222.nii.gz",
+      "hippocampus_229.nii.gz",
+      "hippocampus_230.nii.gz",
+      "hippocampus_235.nii.gz",
+      "hippocampus_236.nii.gz",
+      "hippocampus_243.nii.gz",
+      "hippocampus_244.nii.gz",
+      "hippocampus_268.nii.gz",
+      "hippocampus_294.nii.gz",
+      "hippocampus_301.nii.gz",
+      "hippocampus_302.nii.gz",
+      "hippocampus_337.nii.gz",
+      "hippocampus_338.nii.gz",
+      "hippocampus_351.nii.gz",
+      "hippocampus_352.nii.gz",
+      "hippocampus_358.nii.gz",
+      "hippocampus_361.nii.gz",
+      "hippocampus_366.nii.gz",
+      "hippocampus_372.nii.gz",
+      "hippocampus_373.nii.gz",
+      "hippocampus_374.nii.gz",
+      "hippocampus_389.nii.gz",
+      "hippocampus_390.nii.gz"
+    ],
+    "test": [
+      "hippocampus_001.nii.gz",
+      "hippocampus_003.nii.gz",
+      "hippocampus_004.nii.gz",
+      "hippocampus_037.nii.gz",
+      "hippocampus_038.nii.gz",
+      "hippocampus_044.nii.gz",
+      "hippocampus_105.nii.gz",
+      "hippocampus_106.nii.gz",
+      "hippocampus_109.nii.gz",
+      "hippocampus_138.nii.gz",
+      "hippocampus_175.nii.gz",
+      "hippocampus_176.nii.gz",
+      "hippocampus_207.nii.gz",
+      "hippocampus_215.nii.gz",
+      "hippocampus_216.nii.gz",
+      "hippocampus_223.nii.gz",
+      "hippocampus_224.nii.gz",
+      "hippocampus_225.nii.gz",
+      "hippocampus_226.nii.gz",
+      "hippocampus_227.nii.gz",
+      "hippocampus_228.nii.gz",
+      "hippocampus_249.nii.gz",
+      "hippocampus_250.nii.gz",
+      "hippocampus_261.nii.gz",
+      "hippocampus_279.nii.gz",
+      "hippocampus_280.nii.gz",
+      "hippocampus_295.nii.gz",
+      "hippocampus_296.nii.gz",
+      "hippocampus_308.nii.gz",
+      "hippocampus_309.nii.gz",
+      "hippocampus_310.nii.gz",
+      "hippocampus_314.nii.gz",
+      "hippocampus_327.nii.gz",
+      "hippocampus_328.nii.gz",
+      "hippocampus_331.nii.gz",
+      "hippocampus_332.nii.gz",
+      "hippocampus_333.nii.gz",
+      "hippocampus_334.nii.gz",
+      "hippocampus_335.nii.gz",
+      "hippocampus_336.nii.gz",
+      "hippocampus_341.nii.gz",
+      "hippocampus_387.nii.gz"
+    ]
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "loss": 1.6579827361636692,
+      "val_dice": 0.5402090503016375
+    },
+    {
+      "epoch": 2,
+      "loss": 1.258561176723904,
+      "val_dice": 0.7709555362658185
+    },
+    {
+      "epoch": 3,
+      "loss": 0.9927339235941569,
+      "val_dice": 0.7735160552169251
+    },
+    {
+      "epoch": 4,
+      "loss": 0.7555476639005873,
+      "val_dice": 0.8361676866254346
+    },
+    {
+      "epoch": 5,
+      "loss": 0.5227896094322204,
+      "val_dice": 0.8648144185783507
+    },
+    {
+      "epoch": 6,
+      "loss": 0.3439990917841593,
+      "val_dice": 0.8481579368476578
+    },
+    {
+      "epoch": 7,
+      "loss": 0.24819207588831585,
+      "val_dice": 0.871726969147542
+    },
+    {
+      "epoch": 8,
+      "loss": 0.20980397860209146,
+      "val_dice": 0.8771217361231318
+    },
+    {
+      "epoch": 9,
+      "loss": 0.1885058919588725,
+      "val_dice": 0.873259633775597
+    },
+    {
+      "epoch": 10,
+      "loss": 0.1725571248266432,
+      "val_dice": 0.874901692163002
+    },
+    {
+      "epoch": 11,
+      "loss": 0.16493896113501655,
+      "val_dice": 0.8723583452605578
+    },
+    {
+      "epoch": 12,
+      "loss": 0.15975557698143852,
+      "val_dice": 0.8702921967495553
+    },
+    {
+      "epoch": 13,
+      "loss": 0.15159709188673232,
+      "val_dice": 0.8750952454511992
+    },
+    {
+      "epoch": 14,
+      "loss": 0.14608351124657526,
+      "val_dice": 0.8622858039636367
+    },
+    {
+      "epoch": 15,
+      "loss": 0.14473061164220175,
+      "val_dice": 0.8794697071396479
+    },
+    {
+      "epoch": 16,
+      "loss": 0.14010780917273627,
+      "val_dice": 0.8758101293069571
+    },
+    {
+      "epoch": 17,
+      "loss": 0.13840373622046576,
+      "val_dice": 0.8796146172092908
+    },
+    {
+      "epoch": 18,
+      "loss": 0.13415830930074055,
+      "val_dice": 0.8820632432265779
+    },
+    {
+      "epoch": 19,
+      "loss": 0.1339996682273017,
+      "val_dice": 0.8700173939140105
+    },
+    {
+      "epoch": 20,
+      "loss": 0.13461418681674533,
+      "val_dice": 0.8852844445885127
+    },
+    {
+      "epoch": 21,
+      "loss": 0.12973653475443522,
+      "val_dice": 0.8788285713817677
+    },
+    {
+      "epoch": 22,
+      "loss": 0.1291601512167189,
+      "val_dice": 0.8758935638283444
+    },
+    {
+      "epoch": 23,
+      "loss": 0.12628934648301865,
+      "val_dice": 0.8819622371453679
+    },
+    {
+      "epoch": 24,
+      "loss": 0.12468008200327556,
+      "val_dice": 0.8854309899734434
+    },
+    {
+      "epoch": 25,
+      "loss": 0.12637269099553425,
+      "val_dice": 0.88343059627714
+    },
+    {
+      "epoch": 26,
+      "loss": 0.12205580340491401,
+      "val_dice": 0.8795000807324131
+    },
+    {
+      "epoch": 27,
+      "loss": 0.12345091369416979,
+      "val_dice": 0.8828968838996158
+    },
+    {
+      "epoch": 28,
+      "loss": 0.12186590300665961,
+      "val_dice": 0.8817127739602041
+    },
+    {
+      "epoch": 29,
+      "loss": 0.12183466090096368,
+      "val_dice": 0.8875184065420412
+    },
+    {
+      "epoch": 30,
+      "loss": 0.11701618168089124,
+      "val_dice": 0.8807890504081056
+    },
+    {
+      "epoch": 31,
+      "loss": 0.11994364129172431,
+      "val_dice": 0.8853985125061357
+    },
+    {
+      "epoch": 32,
+      "loss": 0.11755352947447036,
+      "val_dice": 0.8809359674061918
+    },
+    {
+      "epoch": 33,
+      "loss": 0.11578834586673313,
+      "val_dice": 0.8852378116471387
+    },
+    {
+      "epoch": 34,
+      "loss": 0.11469573047426011,
+      "val_dice": 0.8790056095921337
+    },
+    {
+      "epoch": 35,
+      "loss": 0.11586945056915283,
+      "val_dice": 0.8844711986288553
+    },
+    {
+      "epoch": 36,
+      "loss": 0.11162566741307577,
+      "val_dice": 0.884800861618995
+    },
+    {
+      "epoch": 37,
+      "loss": 0.11160748402277629,
+      "val_dice": 0.8810084196871291
+    },
+    {
+      "epoch": 38,
+      "loss": 0.11284141408072577,
+      "val_dice": 0.8826658718845813
+    },
+    {
+      "epoch": 39,
+      "loss": 0.1153091828028361,
+      "val_dice": 0.882182261297689
+    },
+    {
+      "epoch": 40,
+      "loss": 0.11396076414320204,
+      "val_dice": 0.8870510282263728
+    },
+    {
+      "epoch": 41,
+      "loss": 0.11216683387756347,
+      "val_dice": 0.8832564818291646
+    },
+    {
+      "epoch": 42,
+      "loss": 0.11553358501858181,
+      "val_dice": 0.8856128525352623
+    },
+    {
+      "epoch": 43,
+      "loss": 0.10996295478608874,
+      "val_dice": 0.8815986314658232
+    },
+    {
+      "epoch": 44,
+      "loss": 0.11430567238065932,
+      "val_dice": 0.8861022128737227
+    },
+    {
+      "epoch": 45,
+      "loss": 0.10582145584954156,
+      "val_dice": 0.8815788434049174
+    },
+    {
+      "epoch": 46,
+      "loss": 0.1132592757542928,
+      "val_dice": 0.8819451937781496
+    },
+    {
+      "epoch": 47,
+      "loss": 0.10734230677286784,
+      "val_dice": 0.886369188118123
+    },
+    {
+      "epoch": 48,
+      "loss": 0.10840045478608873,
+      "val_dice": 0.8850261771388694
+    },
+    {
+      "epoch": 49,
+      "loss": 0.10733621650271946,
+      "val_dice": 0.8848692696004956
+    },
+    {
+      "epoch": 50,
+      "loss": 0.10697368648317125,
+      "val_dice": 0.8826882040529045
+    },
+    {
+      "epoch": 51,
+      "loss": 0.10358755853441026,
+      "val_dice": 0.8862061388204207
+    },
+    {
+      "epoch": 52,
+      "loss": 0.10335288047790528,
+      "val_dice": 0.8856716898222428
+    },
+    {
+      "epoch": 53,
+      "loss": 0.10850084490246242,
+      "val_dice": 0.8806531518033781
+    },
+    {
+      "epoch": 54,
+      "loss": 0.10569768879148696,
+      "val_dice": 0.8848206499225152
+    },
+    {
+      "epoch": 55,
+      "loss": 0.10202827983432346,
+      "val_dice": 0.8878140046831948
+    },
+    {
+      "epoch": 56,
+      "loss": 0.10579754246605767,
+      "val_dice": 0.8825020505553534
+    },
+    {
+      "epoch": 57,
+      "loss": 0.10207785632875231,
+      "val_dice": 0.8834400500994015
+    },
+    {
+      "epoch": 58,
+      "loss": 0.10228079160054525,
+      "val_dice": 0.8806694778822032
+    },
+    {
+      "epoch": 59,
+      "loss": 0.10613901615142822,
+      "val_dice": 0.8816671193728617
+    },
+    {
+      "epoch": 60,
+      "loss": 0.10391041570239597,
+      "val_dice": 0.8826157185544619
+    }
+  ]
+}
