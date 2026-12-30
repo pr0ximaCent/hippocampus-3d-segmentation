@@ -6,7 +6,7 @@
 
 *Real data: one scan from the dataset with the expert's labels. No model output is shown here.*
 
-> **Status:** code complete and tested. The full experiment has not been run yet, so there are no results below.
+**Short answer:** on 42 unseen scans the model reached a mean Dice of 0.87, and 0.79 on the worst one. But it measured the volume 3.6% too large on average, and the smallest hippocampi were affected most.
 
 ## The question
 
@@ -40,14 +40,39 @@ Dice and HD95 are reported separately for the front (anterior) and back (posteri
 
 ## Results
 
-Not run yet. After running the steps below, these files appear in `results/`:
+177 scans for training, 41 for choosing the model, 42 for testing. The 42 test scans come from 26 people who appear nowhere else.
 
-| File | What it shows | What to look for |
-|---|---|---|
-| `table.md` | Scores per part and the volume error, ready to paste here | The worst scan, not only the mean |
-| `figures/cases.png` | Worst, typical and best scan, in 2D and 3D | What the failures have in common |
-| `figures/volume.png` | Volume difference for each scan | An average away from 0 means the model is always too big or too small |
-| `scans.csv` | Every test scan, worst first | |
+| Part | Dice (mean) | Dice (worst scan) | Boundary error, HD95 (median) |
+|---|---|---|---|
+| Anterior | 0.882 | 0.792 | 1.00 mm |
+| Posterior | 0.867 | 0.769 | 1.00 mm |
+
+### Where does it fail?
+
+![Worst, typical and best test scan, in 2D and 3D](results/figures/cases.png)
+
+*Expert and model are shown on the same slice.*
+
+There were no complete failures. Even in the worst scan (0.79) the shape and place are right. The mistakes are at the edge, and at the border between the front and the back part, which lies in a slightly different place. The model's surfaces are smoother than the expert's.
+
+### Is the volume right?
+
+![Volume difference for every test scan](results/figures/volume.png)
+
+- **Slightly too large:** +105 mm³ on average, which is 3.6%. The 95% range is -153 to +363 mm³.
+- **Single scans can be far off:** 14 of 42 were wrong by more than 5%, and 4 by more than 10%.
+- **Small hippocampi are overestimated most:** +178 mm³ (6.5%) in the smallest third, against about +70 mm³ (2%) in the others. A small hippocampus is exactly what a doctor looks for, so this error would hide part of the finding.
+- **A good Dice does not guarantee a good volume.** The scan with the largest volume error (+16%) had a normal Dice of 0.87. The scan with the second-worst Dice (0.79) had a volume error of only 1%.
+
+Every test scan is listed in [`results/scans.csv`](results/scans.csv).
+
+## A trap in this dataset
+
+The scans come in pairs: 001 and 002 are the two sides of the same brain, 003 and 004 of the next one, and so on. The dataset does not say this in its files. It shows in the brightness, which is almost identical within these pairs and clearly different between neighbours from different pairs. The numbers also fit: the files hold 390 scans, and the dataset paper reports 195 people.
+
+If the scans are split at random, the left side of a brain can be used for training and the right side for testing. The first version of this project did exactly that, and 29 of its 39 test scans had their other side in training or validation. Its mean Dice was 0.883. With the corrected split it is 0.874. The test scans are not the same, so the difference is only a rough guide to the effect.
+
+The split now keeps both sides together (`person` and `split_cases` in `data.py`), and a test checks it.
 
 ## How to run
 
@@ -90,7 +115,7 @@ python -m hippocampus.evaluate          # writes the figures and the table
 
 ```
 hippocampus/
-  data.py       downloads, splits and pads the scans
+  data.py       downloads and pads the scans, splits them by person
   model.py      3D U-Net and loss
   metrics.py    Dice, HD95 and volume
   train.py      training and test predictions
@@ -114,7 +139,9 @@ results/        created by the experiment
 
 - The scans are already cropped around the hippocampus. On a full brain scan, it would have to be found first.
 - All scans come from one hospital, so other scanners may give worse results.
-- The test set has 39 scans, so small differences between models may be chance.
+- The test set has 42 scans from 26 people, and the model was trained once. Small differences between models may be chance.
+- Which scans belong to the same person was worked out from their numbers and brightness. The dataset does not confirm it.
+- The people were healthy or had a psychotic disorder. Hippocampi shrunken by dementia were not tested.
 - This is a learning project, not a medical tool.
 
 ## Data
