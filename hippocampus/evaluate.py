@@ -53,9 +53,9 @@ def draw_surface(ax, label, title):
     ax.set_title(title, fontsize=11)
 
 
-def draw_slice(ax, image, label, title, outline=True):
-    """Show the slice with the most hippocampus, with or without the outline."""
-    k = int((label > 0).sum(axis=(0, 1)).argmax())
+def draw_slice(ax, image, label, title, outline=True, k=None):
+    """Show slice k, or the slice with the most hippocampus, with or without the outline."""
+    k = int((label > 0).sum(axis=(0, 1)).argmax()) if k is None else k
     ax.imshow(image[:, :, k].T, cmap="gray", origin="lower")
     for part, color in COLORS.items():
         if outline and (label[:, :, k] == part).any():
@@ -77,9 +77,10 @@ def make_all(results="results"):
     fig = plt.figure(figsize=(11, 9), layout="constrained")
     for r, (title, row) in enumerate(picks.items()):
         i = position[df["scan"][row]]
+        k = int((saved["truth"][i] > 0).sum(axis=(0, 1)).argmax())  # the same slice for expert and model
         for c, kind in enumerate(("truth", "guess")):
             who = "expert" if kind == "truth" else f"model, Dice {df['dice_mean'][row]:.2f}"
-            draw_slice(fig.add_subplot(3, 4, 4 * r + c + 1), saved["image"][i], saved[kind][i], f"{title}: {who}")
+            draw_slice(fig.add_subplot(3, 4, 4 * r + c + 1), saved["image"][i], saved[kind][i], f"{title}: {who}", k=k)
             draw_surface(fig.add_subplot(3, 4, 4 * r + c + 3, projection="3d"), saved[kind][i], who)
     fig.savefig(figures / "cases.png", dpi=140)
     plt.close(fig)
